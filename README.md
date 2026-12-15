@@ -2,7 +2,7 @@
 
 **B2B Growth Marketing Manager | Acquisition, conversion and lifecycle growth**
 
-I help teams find and fix barriers to growth across paid search, SEO and AI search, landing pages, analytics and CRM. I use performance data to decide what to improve and how to measure it.
+I help teams find and fix barriers to growth across paid search, SEO and AI search, landing pages, analytics and CRM. I use performance data to decide what to improve and how to measure it. And when the team is short? I develop too.
 
 ### Some highlights
 
