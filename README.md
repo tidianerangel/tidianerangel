@@ -11,14 +11,14 @@ I help B2B teams find and fix growth barriers across acquisition, website conver
 - Saved approximately **$90,000 in PPC spend** through paid search optimization.
 - Grew website traffic by **250%** and sales by **18%** over two years while managing a 30-product full-funnel strategy.
 
-### Selected case studies
+### Some case studies
 
 - [AI search visibility](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/blob/main/case-studies/ai-search-visibility/README.md)
 - [Full-funnel growth and paid media](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/blob/main/case-studies/full-funnel-growth/README.md)
 - [Conversion and lifecycle](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/blob/main/case-studies/conversion-lifecycle/README.md)
 - [B2B growth portfolio](https://github.com/tidianerangel/b2b-growth-marketing-portfolio)
 
-### Practical marketing builds
+### Currently building
 
 - [Marketing Measurement Audit](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/marketing-measurement-audit) — checks conversion definitions, tracking and attribution before decisions about campaigns.
 - [AI Search Evidence Check](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/ai-search-evidence-check) — demonstrates how to check comparability before interpreting AI visibility changes.
