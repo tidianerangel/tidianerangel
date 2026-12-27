@@ -20,9 +20,9 @@ I help B2B teams find and fix growth barriers across acquisition, website conver
 
 ### Currently building
 
-- [Marketing Measurement Audit](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/marketing-measurement-audit) — checks conversion definitions, tracking and attribution before decisions about campaigns.
-- [AI Search Evidence Check](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/ai-search-evidence-check) — demonstrates how to check comparability before interpreting AI visibility changes.
-- [B2B Growth Funnel Audit](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/b2b-growth-funnel-audit) — identifies conversion gaps and flags insufficient or inconsistent funnel evidence.
+- [Marketing Measurement Audit](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/marketing-measurement-audit) - checks conversion definitions, tracking and attribution before decisions about campaigns.
+- [AI Search Evidence Check](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/ai-search-evidence-check) - demonstrates how to check comparability before interpreting AI visibility changes.
+- [B2B Growth Funnel Audit](https://github.com/tidianerangel/b2b-growth-marketing-portfolio/tree/main/builds/b2b-growth-funnel-audit) - identifies conversion gaps and flags insufficient or inconsistent funnel evidence.
 
 *Tool examples use synthetic inputs, not employer data or measured client results.*
 
